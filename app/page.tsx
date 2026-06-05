@@ -89,7 +89,7 @@ export default function Home() {
 
                 {/* Brand tags */}
                 <div className="flex flex-wrap gap-2 mb-5">
-                  {['TRIVENI TURBINES', 'TDPS', 'BHEL', 'SIEMENS', 'ANDRITZ', 'WEG', 'SNM', 'ABB', 'STAMFORD'].map((b, i) => (
+                  {['TRIVENI TURBINES', 'TDPS', 'BHEL', 'SIEMENS', 'ANDRITZ', 'WEG', 'SNM', 'ABB'].map((b, i) => (
                     <span key={i} className="text-xs font-bold px-3 py-1 rounded-full border border-white/30 text-white bg-white/10">{b}</span>
                   ))}
                 </div>

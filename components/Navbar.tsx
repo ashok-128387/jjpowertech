@@ -54,7 +54,7 @@ export default function Navbar() {
                   JJ POWER TECH.
                 </span>
                 <span className="hidden sm:block text-base font-semibold tracking-wide mt-1 italic underline text-gray-900" style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}>
-                  We are the Doctor&apos;s for Turbines and Generator&apos;s
+                  We are the doctors for your steam TURBINES and Generator&apos;s
                 </span>
               </div>
             </Link>
@@ -177,7 +177,7 @@ export default function Navbar() {
                 <Image src="/logo.webp" alt="JJ Power Tech" width={140} height={48} className="h-12 w-auto object-contain shrink-0" />
                 <div className="min-w-0">
                   <p className="font-extrabold text-base leading-tight truncate" style={{ color: '#002290', fontFamily: 'Georgia, "Times New Roman", serif' }}>JJ POWER TECH.</p>
-                  <p className="text-xs font-medium italic underline text-gray-900 truncate" style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}>We are the Doctor&apos;s for Turbines and Generator&apos;s</p>
+                  <p className="text-xs font-medium italic underline text-gray-900 truncate" style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}>We are the doctors for your steam TURBINES and Generator&apos;s</p>
                 </div>
               </div>
               <button onClick={() => setOpen(false)} className="p-1.5 rounded-xl text-gray-500 hover:bg-blue-50 border border-blue-100 transition shrink-0">
